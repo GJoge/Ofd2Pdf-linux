@@ -1,0 +1,27 @@
+# Build outputs
+**/bin/
+**/obj/
+**/publish/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Git files
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Fonts (user should mount their own)
+fonts/*.ttf
+fonts/*.ttc
+
+# Temporary files
+*.ofd
+*.pdf
+*.tmp
