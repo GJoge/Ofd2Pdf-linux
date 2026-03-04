@@ -1,3 +1,10 @@
+// Ofd2Pdf - Convert OFD files to PDF
+// Based on: https://github.com/taurusxin/Ofd2Pdf
+// Modifications: Removed Windows GUI, focused on Linux CLI
+// Original Copyright (c) 2024 TaurusXin
+// Modified Copyright (c) 2026 GJoge
+// Licensed under MIT License
+
 using Spire.Pdf.Conversion;
 using System;
 using System.IO;

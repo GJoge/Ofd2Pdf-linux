@@ -1,5 +1,7 @@
 # Ofd2Pdf
 
+> 本项目是基于 [taurusxin/Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf) 的再开发版本，移除 Windows GUI 部分，专注于 Linux 命令行工具。
+
 Convert OFD files to PDF files on Ubuntu/Linux.
 
 在 Ubuntu/Linux 下将 OFD 文件转换为 PDF 文件。
@@ -252,12 +254,13 @@ sudo rm /usr/local/bin/ofd2pdf
 
 - Spire.PDF 免费版限制：最多 10 页文档
 
-## 源代码
-
-本项目基于 [Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf) 修改，移除了 Windows GUI 部分，专注于 Linux 命令行工具。
-
 ## 许可证
 
-详见 [LICENSE.txt](LICENSE.txt)
+详见 [LICENSE](LICENSE)
 
-本项目采用 MIT 许可证，Copyright (c) 2026 GJoge (https://github.com/GJoge)
+本项目采用 MIT 许可证。
+
+- **修改版本**: Copyright (c) 2026 GJoge (https://github.com/GJoge)
+- **原项目**: Copyright (c) 2024 TaurusXin (https://github.com/taurusxin)
+
+原项目地址：https://github.com/taurusxin/Ofd2Pdf

@@ -5,6 +5,9 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <Authors>GJoge</Authors>
+    <Copyright>Copyright (c) 2026 GJoge; Original Copyright (c) 2024 TaurusXin</Copyright>
+    <Description>Convert OFD files to PDF on Linux. Based on https://github.com/taurusxin/Ofd2Pdf</Description>
   </PropertyGroup>
 
   <ItemGroup>
